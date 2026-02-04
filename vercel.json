@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "skill-sniper-marketing",
+  "builds": [
+    { "src": "marketing/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/marketing/$1" }
+  ]
+}
