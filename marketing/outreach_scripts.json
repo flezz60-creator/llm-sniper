@@ -1,0 +1,19 @@
+{
+  "business_owners": {
+    "cold_email": {
+      "subject": "Ihre Baustellen stehen still? Wir haben die Lösung.",
+      "body": "Sehr geehrte(r) [Name],\n\nwährend andere Betriebe über den Fachkräftemangel klagen, besetzen unsere Partner ihre Stellen innerhalb von 30 Tagen mit Top-Leuten.\n\nWir von Skill-Sniper inserieren keine Stellenanzeigen. Wir gehen direkt dorthin, wo Ihre Wunsch-Handwerker heute arbeiten – und überzeugen sie von Ihrem Betrieb.\n\nHaben Sie nächste Woche 10 Minuten Zeit für einen kurzen Austausch?\n\nBeste Grüße,\nIhr Skill-Sniper Team"
+    },
+    "linkedin_outreach": {
+      "message": "Hallo [Name], ich sehe, dass [Firmenname] im Bereich [Gewerk] stark wächst. Haben Sie aktuell das Problem, dass die passenden Fachkräfte fehlen, um die Aufträge abzuarbeiten? Wir haben eine Methode entwickelt, wie wir Handwerker direkt aus der Anstellung für Sie gewinnen. Interesse an einem kurzen Pitch?"
+    }
+  },
+  "candidates": {
+    "linkedin_message": {
+      "message": "Hallo [Vorname], ich bin über dein Profil gestolpert und deine Erfahrung als [Jobtitel] bei [Aktuelle Firma] ist beeindruckend. Ich habe aktuell eine Position in [Region] offen, die deutlich bessere Konditionen und ein moderneres Arbeitsumfeld bietet als der Standard. Hättest du Lust auf einen diskreten Austausch heute oder morgen Abend?"
+    },
+    "whatsapp_message": {
+      "message": "Hi [Vorname], hier ist [Dein Name] von Skill-Sniper. 🎯 Ich habe dein Profil gesehen und glaube, dass du perfekt auf eine exklusive Stelle als [Jobtitel] in [Stadt] passen würdest. Es geht um [Vorteil: z.B. 4-Tage-Woche / 20% mehr Gehalt]. Hast du kurz Zeit zum Telefonieren?"
+    }
+  }
+}

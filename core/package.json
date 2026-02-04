@@ -1,0 +1,27 @@
+{
+  "name": "skill-sniper",
+  "version": "1.0.0",
+  "description": "Skill-Sniper Core MVP",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^25.2.0",
+    "@types/sqlite3": "^3.1.11",
+    "axios": "^1.13.4",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.6.1",
+    "openai": "^4.104.0",
+    "puppeteer": "^24.1.1",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

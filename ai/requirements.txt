@@ -1,0 +1,4 @@
+openai
+flask
+twilio
+python-dotenv
