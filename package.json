@@ -1,0 +1,25 @@
+{
+  "name": "skill-sniper-production",
+  "version": "1.0.0",
+  "description": "Skill-Sniper Autonomous Business Loop",
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm orchestrator.ts",
+    "dev": "nodemon --loader ts-node/esm orchestrator.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.13.4",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "openai": "^4.104.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.1",
+    "nodemon": "^3.1.9"
+  }
+}
